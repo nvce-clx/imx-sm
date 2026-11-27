@@ -39,9 +39,9 @@
 
 /*!
 
-@defgroup CONFIG_MX95EVK CONFIG_MX95EVK: i.MX95 EVK Configuration Data
+@defgroup CONFIG_MX95OPTIMA CONFIG_MX95OPTIMA: i.MX95 Calixto Optima SOM
 
-@brief Module for i.MX95 EVK Configuration Data.
+@brief Module for i.MX95 Calixto Optima SOM.
 
 */
 

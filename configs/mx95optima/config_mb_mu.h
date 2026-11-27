@@ -34,7 +34,7 @@
 
 /*==========================================================================*/
 /*!
- * @addtogroup CONFIG_MX95EVK
+ * @addtogroup CONFIG_MX95OPTIMA
  * @{
  *
  * @file

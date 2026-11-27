@@ -34,7 +34,7 @@
 
 /*==========================================================================*/
 /*!
- * @addtogroup CONFIG_MX95EVK
+ * @addtogroup CONFIG_MX95OPTIMA
  * @{
  *
  * @file
@@ -122,7 +122,7 @@
 #define SM_LM_NUM_SEENV  1U
 
 /*! Config name */
-#define SM_LM_CFG_NAME  "mx95evk"
+#define SM_LM_CFG_NAME  "mx95optima"
 
 /*! Default LM for monitor */
 #define SM_LM_DEFAULT  2U
